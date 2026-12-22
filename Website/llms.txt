@@ -1,0 +1,39 @@
+# DiveTone
+
+> Underwater photo and video editor for iPhone and iPad (iOS/iPadOS 17+). Restores underwater color on-device; free to edit, one-time Pro purchase, no subscription. App Store: https://apps.apple.com/app/id6802057003
+
+These files describe what the app can do and how to guide a user through it (version 2.7). Use the exact button labels from the glossary. Answer in the user's language. Do not invent features; if something is not described here, say you are not sure and point to support (divetone@outlook.com).
+
+## Documentation (English)
+
+- [overview](https://lingogo2025.github.io/DiveTone/Website/ai/overview.md): What DiveTone is, platforms, price, Free vs Pro, offline behaviour
+- [getting-started](https://lingogo2025.github.io/DiveTone/Website/ai/getting-started.md): Basic flow and step-by-step answers to "How do I...?"
+- [library](https://lingogo2025.github.io/DiveTone/Website/ai/library.md): Home screen, adding media, views, filters, batch actions
+- [photo-editing](https://lingogo2025.github.io/DiveTone/Website/ai/photo-editing.md): Photo editor, tabs, curves, versions, photo info
+- [styles](https://lingogo2025.github.io/DiveTone/Website/ai/styles.md): Standard, themed and custom styles and switching rules
+- [subjects-and-cleanup](https://lingogo2025.github.io/DiveTone/Website/ai/subjects-and-cleanup.md): Subjects, black background, backscatter and bubble removal
+- [video](https://lingogo2025.github.io/DiveTone/Website/ai/video.md): Video editing, segments, frame capture, HDR export
+- [export](https://lingogo2025.github.io/DiveTone/Website/ai/export.md): Export formats, metadata, RAW, watermarks
+- [pro-and-sync](https://lingogo2025.github.io/DiveTone/Website/ai/pro-and-sync.md): Pro purchase, editing across iPhone and iPad, AirDrop originals
+- [settings-and-support](https://lingogo2025.github.io/DiveTone/Website/ai/settings-and-support.md): Settings, privacy, troubleshooting, limits, contact
+- [glossary](https://lingogo2025.github.io/DiveTone/Website/ai/glossary.md): Exact button labels in English, Chinese and Japanese
+
+## 繁體中文
+
+- [overview](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/overview.md): 產品定位、平台、價格、免費與 Pro、離線
+- [getting-started](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/getting-started.md): 基本流程與「我想要……」操作步驟
+- [library](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/library.md): 首頁、加入媒體、瀏覽、篩選、批次
+- [photo-editing](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/photo-editing.md): 照片編輯、分頁、曲線、版本、資訊
+- [styles](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/styles.md): 標準、主題、自訂風格與切換規則
+- [subjects-and-cleanup](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/subjects-and-cleanup.md): 主體、黑背景、雜點與氣泡
+- [video](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/video.md): 影片編輯、分段、擷取影格、HDR
+- [export](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/export.md): 匯出格式、照片資訊、RAW、浮水印
+- [pro-and-sync](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/pro-and-sync.md): Pro、跨裝置編輯、AirDrop 傳原始檔
+- [settings-and-support](https://lingogo2025.github.io/DiveTone/Website/ai/zh-Hant/settings-and-support.md): 設定、隱私、疑難排解、限制、聯絡
+
+## Optional
+
+- [Full text in one file](https://lingogo2025.github.io/DiveTone/Website/llms-full.txt): all English documents combined
+- [Feature list page](https://lingogo2025.github.io/DiveTone/Website/features.html): the same content for people
+- [Privacy policy](https://lingogo2025.github.io/DiveTone/DiveTonePolicy/privacy.html)
+- [Terms of use](https://lingogo2025.github.io/DiveTone/DiveTonePolicy/terms.html)
