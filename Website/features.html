@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="DiveTone 完整功能清單 / Complete DiveTone feature list">
+<title>DiveTone｜完整功能清單</title>
+<link rel="icon" type="image/png" href="./assets/divetone-icon.png">
+<link rel="alternate" type="text/plain" href="./llms.txt" title="llms.txt">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#f3f8fa,#081a24);--surface:light-dark(#fff,#112833);--ink:light-dark(#132f3d,#edf6f8);--muted:light-dark(#59717c,#b1c2c9);--line:light-dark(#d7e4e8,#29424e);--blue:light-dark(#087ea8,#83ddf0);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:22px clamp(16px,4vw,32px) 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+a{color:var(--blue);overflow-wrap:anywhere}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:760;font-size:18px}
+.brand img{width:36px;height:36px;border-radius:10px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:28px 0 8px}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+nav a{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;text-decoration:none}
+section{margin-top:18px;padding:6px clamp(16px,3vw,28px) 18px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+h2{font-size:23px;line-height:1.3}
+h3{font-size:17px;margin-top:26px}
+p,li,td,th{font-size:15px}
+li{margin:4px 0}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+footer{margin-top:28px;font-size:12px;color:var(--muted)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" id="home" href="./index.html"><img src="./assets/divetone-icon.png" alt=""><span>DiveTone</span></a>
+<a id="switch" href="?lang=en">English</a>
+</header>
+<main id="zh">
+<h1>完整功能清單</h1>
+<p>DiveTone 2.7 的全部功能與操作方式。</p>
+<nav><ul><li><a href="#zh-overview">DiveTone 總覽</a></li><li><a href="#zh-getting-started">快速上手與常見操作</a></li><li><a href="#zh-library">首頁：媒體專案庫</a></li><li><a href="#zh-photo-editing">照片編輯</a></li><li><a href="#zh-styles">風格</a></li><li><a href="#zh-subjects-and-cleanup">主體、黑背景與清潔</a></li><li><a href="#zh-video">影片編輯</a></li><li><a href="#zh-export">匯出、照片資訊與浮水印</a></li><li><a href="#zh-pro-and-sync">Pro 與跨裝置編輯</a></li><li><a href="#zh-settings-and-support">設定、隱私與支援</a></li></ul></nav>
+<section id="zh-overview">
+<h2>DiveTone 總覽</h2>
+<p>DiveTone 是由來自台灣的潛水員打造的 iPhone 與 iPad 水下照片、影片調色 App。目標是找回當次下潛的色彩、層次與氛圍，而不是把所有海洋修成同一種顏色。</p>
+<h3>適合誰</h3>
+<p>DiveTone 適合想做這些事的潛水員與水下攝影者：</p>
+<ul>
+<li>修正偏藍偏綠、灰濛或紅色流失的水下照片與影片；</li>
+<li>減少閃燈或攝影燈打出的白點，或去除照片裡的氣泡；</li>
+<li>用 iPhone 或 iPad 調色，在船上或沒網路的偏遠潛點也能編輯已在裝置上的媒體；</li>
+<li>影像處理留在裝置上，不上傳到 DiveTone 伺服器；</li>
+<li>免費編輯、不強制加浮水印，Pro 買一次就好、不用訂閱。</li>
+</ul>
+<p>以下情況不適合：</p>
+<ul>
+<li>需要 Android、Windows 或網頁版；</li>
+<li>要求保證清掉所有雜點與氣泡、大光球或整片氣泡簾；</li>
+<li>要去除影片裡的氣泡；</li>
+<li>要把 PQ／HDR10 影片匯出成 HDR。</li>
+</ul>
+<h3>基本資料</h3>
+<ul>
+<li>平台：iOS／iPadOS 17 以上（iPhone、iPad、可折疊 iPhone，支援旋轉、Split View、Stage Manager）。沒有 Android、Windows 或網頁版。</li>
+<li>App Store：<a href="https://apps.apple.com/app/id6802057003">https://apps.apple.com/app/id6802057003</a></li>
+<li>本文件對應版本：2.7</li>
+<li>價格：免費下載、完整編輯；Pro 為一次性永久購買，不是訂閱。價格以 App Store 顯示為準。</li>
+<li>免費版不強制加官方浮水印。</li>
+<li>媒體來源：Apple Photos。</li>
+<li>影像分析、主體辨識、遮罩與調色都在裝置上完成，不上傳到 DiveTone 伺服器。</li>
+<li>非破壞性編輯：刪除專案不會刪除照片 App 裡的原始檔。</li>
+<li>介面 23 種語言：繁中、簡中、英、日、韓、西、法、德、義、葡（巴西／葡萄牙）、荷、泰、印尼、馬來、菲律賓、越南、阿拉伯、土耳其、希臘、波蘭、俄、希伯來文。</li>
+</ul>
+<h3>能做什麼</h3>
+<ul>
+<li>自動水下校色：紅光流失、藍綠色偏、低對比、水霧。</li>
+<li>三種標準風格（鮮豔、自然、經典）、八種主題風格、自訂風格。</li>
+<li>手動調整色彩、光線、細節與背景水色。</li>
+<li>照片最多三個主體分開調整，遮罩可用畫筆修整；黑背景效果。</li>
+<li>水中雜點、密集顆粒、加強清除、去除氣泡（照片）。</li>
+<li>裁切旋轉、前後比較。</li>
+<li>影片分段調色、擷取影格、HEVC 與 HLG HDR 匯出。</li>
+<li>專案庫：照片牆／清單／地圖、分組排序、篩選、批次風格與匯出。</li>
+<li>輸出到照片 App、分享／AirDrop 或「檔案」，可控制照片資訊與浮水印。</li>
+<li>Pro：無限匯出、版本管理、專業曲線、跨裝置編輯。</li>
+</ul>
+<h3>免費版與 Pro</h3>
+<div class="table"><table><thead><tr><th></th><th>免費版</th><th>Pro（一次購買）</th></tr></thead><tbody>
+<tr><td>完整編輯工具、預覽、上一步／下一步</td><td>有</td><td>有</td></tr>
+<tr><td>每日匯出（裝置當地日）</td><td>15 個不同照片專案、2 個不同影片專案</td><td>不限</td></tr>
+<tr><td>版本面板</td><td>無</td><td>有</td></tr>
+<tr><td>曲線編輯</td><td>無（含曲線的風格仍可套用）</td><td>有</td></tr>
+<tr><td>iPhone／iPad 跨裝置編輯、原始檔傳到另一台</td><td>無</td><td>有</td></tr>
+</tbody></table></div>
+<p>額度計算：同一專案當天重複匯出不重複扣；匯出失敗不扣；影片擷取影格不扣照片額度。</p>
+<h3>需要網路的情況</h3>
+<p>下載 iCloud 原始檔、示範素材、地名查詢、隱私權與使用聲明頁面、寄信聯絡、App Store 評分、查新版本、購買、跨裝置編輯。已在裝置上的媒體可離線編輯與匯出。</p>
+</section>
+<section id="zh-getting-started">
+<h2>快速上手與常見操作</h2>
+<h3>基本流程</h3>
+<ol>
+<li>首頁點 <strong>＋</strong>（加入影像；直向在下方、橫向在右側）。</li>
+<li>從照片圖庫選照片或影片，依提示允許相簿存取。</li>
+<li>App 會建立專案並自動產生調色預覽。</li>
+<li>點開專案，選一個風格。</li>
+<li>按 <strong>輸出</strong>，或按 <strong>進階調整</strong> 打開完整工具。</li>
+<li>選目的地：<strong>儲存到相簿</strong>、<strong>分享／AirDrop</strong> 或 <strong>儲存到檔案</strong>。</li>
+</ol>
+<h3>兩種編輯介面</h3>
+<p><strong>極簡編輯介面</strong>（2.7 起預設開）：只顯示調好的成果、風格，以及「進階調整」與「輸出」兩顆按鈕；全螢幕檢視、裁切、向右旋轉在右上角 <strong>⋯</strong>。按「進階調整」後，這個項目就顯示完整工具。</p>
+<p>可在 設定 ›「編輯與匯出」開關，每台裝置各自設定。</p>
+<p><strong>完整工具</strong>（照片）：風格、主體、色彩、光線、細節五個分頁，預覽上有 <strong>工具</strong> 選單。</p>
+<h3>我想要……</h3>
+<ul>
+<li><strong>看原圖</strong>：長按照片或影片；照片也可以按 <strong>比較</strong> 拖分割線。</li>
+<li><strong>復原</strong>：預覽下方的上一步／下一步（iPad 鍵盤 ⌘Z、⇧⌘Z），只在這次編輯期間有效。</li>
+<li><strong>換風格</strong>：點風格卡片；主題風格在三張標準卡片下面那一列，可左右捲。</li>
+<li><strong>色彩濃一點</strong>：色彩分頁 &gt; 色彩濃度（或色溫、色調）。</li>
+<li><strong>亮一點</strong>：光線分頁 &gt; 曝光；起霧用去霧。</li>
+<li><strong>改海水的藍</strong>：色彩分頁 &gt; 水色色調／純度／深度（經典風格沒有）。</li>
+<li><strong>讓潛水員或魚更突出</strong>：主體分頁 &gt; 主體曝光、色溫、色彩濃度，或開黑背景。</li>
+<li><strong>清白點</strong>：細節分頁 &gt; 水中雜點；不夠再用密集顆粒、加強清除。</li>
+<li><strong>去氣泡</strong>：工具 &gt; 氣泡範圍，標示並儲存範圍，再到細節分頁開「去除氣泡」。</li>
+<li><strong>裁切或旋轉</strong>：工具 &gt; 裁切／向右旋轉 90°。</li>
+<li><strong>很多張套同一種樣子</strong>：首頁多選 &gt; 批次套用風格；或先「存成風格」。</li>
+<li><strong>重來</strong>：版本（Pro）&gt; 原始圖片；或「重設」此風格的調整。</li>
+<li><strong>再看一次畫面導引</strong>：按 <strong>？</strong>，或 說明 &gt; 操作教學。</li>
+<li><strong>沒有潛水照片想試用</strong>：說明 &gt; 下載示範素材（需網路）。</li>
+</ul>
+</section>
+<section id="zh-library">
+<h2>首頁：媒體專案庫</h2>
+<p>照片與影片都以「專案」混合顯示。</p>
+<h3>加入媒體</h3>
+<ul>
+<li>選擇器分「影像」（依時間）與「相簿」（含共享相簿、媒體類型）；單指拖曳連續選取，雙指縮放密度；已加入的會標示並排除。</li>
+<li>左下「篩選」可設媒體條件、日期與排序。</li>
+<li>同一個照片資產只建一個專案。</li>
+<li>有限相簿授權下，暫時讀不到原始檔的專案會隱藏（編輯資料保留），用「管理可存取影像」重新授權。</li>
+<li>iCloud：照片可先用本機版本、背景取原始檔；影片一律不自動下載，會顯示大小與下載按鈕。</li>
+</ul>
+<h3>三種瀏覽方式</h3>
+<ul>
+<li><strong>照片牆</strong>：雙指縮放調整每列張數。</li>
+<li><strong>清單</strong>：資訊較完整，左滑加入最愛。</li>
+<li><strong>地圖</strong>：有 GPS 的專案以圓形縮圖顯示在 Apple 地圖，可切標準／衛星／混合。</li>
+</ul>
+<h3>顯示設定與篩選</h3>
+<p>「顯示」或標題下的「篩選」：顯示方式、篩選（媒體類型、編輯狀態、最愛）、分組（地點約 20–200 公里、拍攝日、加入日、影像格式）、排序（最近編輯、拍攝日期、加入日期、拍攝地點緯度），可回復預設。</p>
+<h3>多選與批次</h3>
+<p>按 <strong>選取</strong>：我的最愛、批次套用風格、批次資訊、刪除、匯出。</p>
+<ul>
+<li>照片牆可跨格拖曳選取；全選只含目前看得到的項目。</li>
+<li><strong>批次資訊</strong>：拍攝時間平移 ±24 小時、地圖指定位置、攝影者名稱；只存在 DiveTone，輸出時依照片資訊設定寫入。</li>
+<li><strong>批次套用風格</strong>：只處理照片。套主題或自訂風格會取代手動調整；改回標準風格會重設主題／自訂帶來的調整。裁切、旋轉、主體範圍、清潔、黑背景與資訊保留。完成後可整批復原一次（離開或開始下一批前）。</li>
+<li><strong>批次匯出</strong>：只處理照片，逐張輸出、各自保留調整；原始檔在 iCloud 時可選先下載、用本機版本或略過。</li>
+<li><strong>刪除</strong>：只刪專案與縮圖，不刪照片原始檔。</li>
+</ul>
+<p>批次作業進背景會停止。</p>
+</section>
+<section id="zh-photo-editing">
+<h2>照片編輯</h2>
+<p>自動水下校色先套用，手動調整是最後一層；數值 0 代表不調整。</p>
+<h3>主畫面</h3>
+<ul>
+<li>重算時預覽顯示「處理中…」。</li>
+<li><strong>比較</strong>：可拖曳原圖／結果分割線；長按看原圖。</li>
+<li>歷史列：上一步、下一步、<strong>版本</strong>。</li>
+<li><strong>工具</strong> 選單：全螢幕檢視、裁切、向右旋轉 90°、主體範圍、氣泡範圍、加強清除範圍、曲線。</li>
+<li>更多選單：照片資訊、裁切與旋轉、照片編輯教學、傳到另一台（Pro 跨裝置編輯）。</li>
+<li>各滑軌旁的 ⓘ 有用途說明。</li>
+</ul>
+<h3>五個分頁</h3>
+<div class="table"><table><thead><tr><th>分頁</th><th>內容</th></tr></thead><tbody>
+<tr><td>風格</td><td>標準風格、主題與自訂風格、調整順序、曲線、存成風格、重設</td></tr>
+<tr><td>主體</td><td>主體 A／B／C：曝光、色溫、色彩濃度；「更多調整」有色調、對比、細節；套用主體範圍；黑背景與強度</td></tr>
+<tr><td>色彩</td><td>色溫、色調、色彩濃度；背景水色的色調、純度、深度；範圍「只調水域」或「整個背景」</td></tr>
+<tr><td>光線</td><td>曝光、去霧、對比</td></tr>
+<tr><td>細節</td><td>水中雜點、密集顆粒、加強清除、去除氣泡、降噪、細節</td></tr>
+</tbody></table></div>
+<h3>曲線（Pro）</h3>
+<p>RGB／明度合成與紅、綠、藍單通道；加點、拖曳、拖離刪點；直方圖；可暫時關閉；重設此通道或全部。<strong>取樣調整</strong>（僅照片）：按住照片上下拖，調整相近色調。<strong>套用</strong>儲存並停留，<strong>完成</strong>儲存並返回。免費版看到介紹頁，既有曲線唯讀、可移除。</p>
+<h3>全螢幕、裁切、旋轉</h3>
+<p>全螢幕可縮放平移、雙擊還原。裁切有三分法格線與四角把手。旋轉每次順時針 90°。</p>
+<h3>版本（Pro）</h3>
+<p>離開編輯頁且有修改會自動保存（最近 20 份，另存「第一次編輯前」）。<strong>原始圖片</strong>一鍵回到完全未調整。按 <strong>＋</strong> 自己命名保存。點版本回到它（仍可上一步），長按改名或刪除。</p>
+<h3>照片資訊</h3>
+<p>檔名、格式、大小、像素、拍攝時間、相機、鏡頭、作者、版權、進階 EXIF、GPS 與地名。可手動指定位置、以整小時修正拍攝時間（±24），只存在 DiveTone，輸出時寫入成品。</p>
+<h3>RAW</h3>
+<p>有 RAW 配對時以 RAW 編輯。</p>
+</section>
+<section id="zh-styles">
+<h2>風格</h2>
+<h3>標準風格</h3>
+<div class="table"><table><thead><tr><th>風格</th><th>特性</th></tr></thead><tbody>
+<tr><td>鮮豔</td><td>色彩、局部層次與主體吸引力較強</td></tr>
+<tr><td>自然</td><td>同一核心但較收斂</td></tr>
+<tr><td>經典</td><td>獨立的一鍵處理：主體與近景中性、遠景保留水色、偏飽和對比；沒有背景水色控制（設計如此）</td></tr>
+</tbody></table></div>
+<h3>主題風格（免費，照片與影片）</h3>
+<p>深海電影感、復古底片、黑白藝術、陽光淺海、清透熱帶、湛藍深潛、極地冰海、海藻森林。</p>
+<p>每個是固定基底加一組手動調整（含曲線）。極地冰海為霜藍海水、主體保留自然色；影片套用時水不霜化。</p>
+<h3>切換規則</h3>
+<ul>
+<li>標準風格互換：只換自動基底，手動調整與曲線保留。</li>
+<li>套用主題或自訂風格：改用該風格的手動設定。</li>
+<li>主題／自訂切回標準：手動調整回到預設。</li>
+<li>裁切、雜點與降噪不受影響。</li>
+<li><strong>重設</strong>：主題回到原始配方，其餘回預設。</li>
+</ul>
+<h3>自訂風格（照片）</h3>
+<p>調整後按 <strong>存成風格</strong>，命名並選圖示。含手動調整與曲線，不含裁切、旋轉、遮罩與清潔範圍。長按可改名或刪除。</p>
+<h3>順序</h3>
+<p><strong>調整順序</strong>：以目前照片預覽各卡片，長按拖曳。主題與自訂共用一份順序；三個標準風格固定在前。</p>
+<h3>新項目的預設風格</h3>
+<p>設定 &gt; 預設風格：任一標準、主題、自訂風格，或自動偵測（照片依場景在自然與經典間選；影片用經典）。不影響既有專案。</p>
+</section>
+<section id="zh-subjects-and-cleanup">
+<h2>主體、黑背景與清潔</h2>
+<h3>主體偵測（照片）</h3>
+<p>裝置端 Apple Vision 建立可修改的主體範圍，最多三個（A、B、C）分開調整；B、C 可刪除。偵測可能漏掉或判錯，請顯示範圍並用畫筆修正。自然與鮮豔預設套用主體範圍，經典預設關閉。</p>
+<h3>主體範圍工具</h3>
+<p>加入／擦除範圍、筆刷大小、上一步／下一步、預覽（眼睛）、？導引。<strong>輔助描邊</strong>：點到辨識物體就整個加入或移出。<strong>套用</strong>儲存並停留、<strong>完成</strong>儲存並返回、<strong>取消</strong>丟棄未儲存變更。</p>
+<h3>黑背景</h3>
+<p>把主體以外壓暗，強度可調；需要有主體。可另設黑背景照片的浮水印。</p>
+<h3>清潔</h3>
+<ul>
+<li><strong>水中雜點</strong>：移除閃燈打亮的微粒，越右越積極；新照片預設開。保護氣泡串與主體高光；不清大光球或氣泡簾。約 80% 以上可能犧牲小細節，請檢查。</li>
+<li><strong>密集顆粒</strong>：預設 0，水中滿是細小亮點時用；水中雜點關閉時停用；75 以上連主體一起處理。</li>
+<li><strong>加強清除</strong>：兩支滑軌拉滿仍清不掉時用；整張、排除主體；保守／標準／積極；顯示找到幾顆。第一次約需數秒。偶爾會把魚身或礁石亮點當雜點，可用「調整範圍」擦掉或選保守。離線可用。</li>
+<li><strong>去除氣泡</strong>：先開 <strong>氣泡範圍</strong>，按「偵測氣泡」或塗抹並儲存，再開「去除氣泡」。偵測可能把珊瑚、礁石或魚當氣泡，請擦掉。離乾淨海水太遠的大區域可能不處理並提示。只有照片。</li>
+<li><strong>降噪</strong>：高段細節較平滑。</li>
+</ul>
+<p>一般預覽的清潔效果可能比匯出少，全螢幕較接近。大型 RAW 記憶體不足時可能略過全解析度清潔。</p>
+<p>效果依照片而異，可能仍有少數雜點或氣泡留下。</p>
+</section>
+<section id="zh-video">
+<h2>影片編輯</h2>
+<h3>基本</h3>
+<ul>
+<li>播放、暫停、拖曳、預覽聲音按鈕、長按看原片。不提供 AirPlay 外接播放。</li>
+<li>iCloud 影片顯示下載按鈕，不自動下載。</li>
+<li>SDR、HLG、PQ 都可編輯並輸出 SDR；HLG 另可輸出 HDR。</li>
+<li>極簡編輯介面與照片相同；已分段的影片直接進完整工具。</li>
+</ul>
+<h3>風格與調整</h3>
+<p>鮮豔、自然、經典與八個主題（影片沒有自訂風格）。曝光、色溫、色調、對比、色彩濃度。曲線（Pro）在 工具 &gt; 曲線。自動校色隨時間平滑，避免閃爍。</p>
+<h3>工具選單</h3>
+<p>全螢幕檢視、曲線、將目前影格匯出成照片、向右旋轉 90°（極簡介面在 <strong>⋯</strong>）。</p>
+<h3>分段</h3>
+<p>預設整支一段。<strong>新增段落</strong>讓不同時間範圍用不同風格、調整與主體設定；拖兩端設定範圍，可「接續前段」「到影片最後」。段落可重疊（清單後面優先）或留空（播原片）。</p>
+<h3>主體辨識（測試版）</h3>
+<p>預設關閉，開啟後主體獨立調色。範圍可能不穩，播放等待與匯出時間可能增加。可預覽單一影格的偵測範圍；沒有手繪遮罩。</p>
+<h3>擷取影格</h3>
+<p>暫停後按「將目前影格匯出成照片」：原尺寸 JPEG 存到照片 App，並建立可編輯的照片專案，不扣照片額度。</p>
+<h3>輸出</h3>
+<p>儲存到相簿、分享／AirDrop、儲存到檔案。整支或依段落（合併或每段一檔）、畫質標準／高、HEVC 保留來源解析度與幀率、保留聲音、QuickTime 資訊、浮水印。<strong>HDR 匯出</strong>（只限 HLG 來源，預設關）：HEVC Main10／HLG／Rec.2020。PQ／HDR10 只能輸出 SDR。匯出時請停留在編輯畫面。</p>
+<p>影片沒有去除氣泡與加強清除。</p>
+</section>
+<section id="zh-export">
+<h2>匯出、照片資訊與浮水印</h2>
+<h3>照片匯出</h3>
+<ol>
+<li>按 <strong>輸出</strong>／分享鈕。</li>
+<li>選儲存到相簿、分享／AirDrop 或儲存到檔案。</li>
+</ol>
+<p>輸出設定：</p>
+<ul>
+<li>格式：自動（盡量維持來源格式，RAW 輸出 JPEG）、JPEG、HEIF、TIFF、PNG。</li>
+<li>照片資訊：完整保留、保留拍攝資訊但移除 GPS、移除全部。</li>
+<li>儲存方式：新增照片（預設，不動原檔）或<strong>覆蓋原照片</strong>（需確認；使用照片 App 的非破壞性編輯，可在照片 App「還原」）。</li>
+<li>RAW：調色結果不是 RAW。可輸出 JPEG、相簿的 RAW＋JPEG 配對，或分享／存檔的 RAW＋編輯結果 ZIP。</li>
+<li>浮水印。</li>
+</ul>
+<p>每個專案記住自己的輸出設定，其餘跟隨 設定 &gt;「編輯與匯出」。</p>
+<h3>浮水印</h3>
+<p>文字或圖片。文字可用固定字或攝影者名稱，字型含手寫與中文，可調顏色、不透明度、陰影。位置 5×5 快速定位、大小、邊距、橫直式預覽。一般與黑背景照片可分開預設。沒選就不加。</p>
+</section>
+<section id="zh-pro-and-sync">
+<h2>Pro 與跨裝置編輯</h2>
+<h3>Pro</h3>
+<p>一次性永久購買，沒有月費或年費，後續更新不再收費。解鎖無限匯出、版本管理、專業曲線、跨裝置編輯。重裝後按 <strong>恢復購買</strong>。離線仍維持 Pro，只有 App Store 撤銷（如退款）才回免費版。入口：FREE／PRO 徽章或 設定 &gt; 目前方案。</p>
+<h3>跨裝置編輯（Pro，預設關閉）</h3>
+<p>兩台裝置登入同一個 Apple 帳號，在設定開啟。</p>
+<ul>
+<li>同步：編輯內容、手改範圍、預覽縮圖、命名版本、自訂風格、部分偏好，存在你自己的 iCloud 私人資料庫，開發者無法讀取。</li>
+<li>DiveTone 不上傳照片與影片本身，另一台透過 iCloud 照片取得。</li>
+<li>只在 App 開著且有網路時同步（<strong>立即同步</strong>或首頁往下拉），不做背景同步。</li>
+<li><strong>同步項目</strong>：每台可排除版本、自訂風格或偏好；編輯內容一律同步。</li>
+<li>收到更新預設先詢問，可改自動套用。兩台改了同一專案時請你選，沒選的存成版本。</li>
+<li>另一台刪的專案進「最近刪除」保留 30 天。</li>
+</ul>
+<h3>「等待照片」項目</h3>
+<p>編輯資料到了、照片還沒到。iCloud 照片傳到後自動接上；也可「重新尋找」、向另一台要原始檔，或「手動選擇照片」。</p>
+<h3>原始檔用 AirDrop 傳到另一台</h3>
+<ol>
+<li>在等待中的裝置按索取，或在有檔案的裝置 <strong>⋯ &gt; 傳到另一台</strong>。</li>
+<li>傳送端按「傳送」，用 AirDrop 選自己的另一台。</li>
+<li>接收端的 iOS 會把檔案存進「檔案」App 的下載項目；點該檔案，再按預覽頁的 <strong>DiveTone</strong> 按鈕（iPhone 在下方、iPad 在右上）。</li>
+<li>存進相簿並接上；可選完成後刪除傳送檔（預設開）。</li>
+</ol>
+<p>需要 Pro、跨裝置編輯開啟、同一個 Apple 帳號。含 RAW 與原況照片。</p>
+</section>
+<section id="zh-settings-and-support">
+<h2>設定、隱私與支援</h2>
+<h3>設定</h3>
+<ul>
+<li>使用體驗：顯示模式（跟隨系統／淺色／深色）、語系。</li>
+<li>編輯與匯出：極簡編輯介面、預設風格、匯出偏好、浮水印。</li>
+<li>網路：是否下載 iCloud 原始檔、僅 Wi-Fi。</li>
+<li>相簿存取：有限授權管理與被隱藏項目。</li>
+<li>跨裝置編輯（Pro）。</li>
+<li>重設 App 偏好：逐項選擇；不會刪照片、專案、調整、自訂風格、浮水印樣式、iCloud 資料、Pro 或額度紀錄。</li>
+</ul>
+<h3>說明頁</h3>
+<p>操作教學、示範素材、與我們聯絡（用你自己的郵件寄出）、Facebook 粉絲專頁、官方網站、評分、關於、隱私權條款、使用聲明、版本紀錄。</p>
+<h3>隱私（請照實說明）</h3>
+<p>影像處理在裝置上完成，照片與影片不上傳到 DiveTone 伺服器。開啟跨裝置編輯時，含預覽縮圖與手改範圍的編輯資料會存到你自己的 iCloud。App 在裝置上保存專案設定、縮圖、遮罩、版本、浮水印與偏好。</p>
+<p>隱私權政策：<a href="https://lingogo2025.github.io/DiveTone/DiveTonePolicy/privacy.html">https://lingogo2025.github.io/DiveTone/DiveTonePolicy/privacy.html</a></p>
+<p>使用條款：<a href="https://lingogo2025.github.io/DiveTone/DiveTonePolicy/terms.html">https://lingogo2025.github.io/DiveTone/DiveTonePolicy/terms.html</a></p>
+<h3>疑難排解</h3>
+<div class="table"><table><thead><tr><th>狀況</th><th>可以試試</th></tr></thead><tbody>
+<tr><td>首頁專案不見了</td><td>檢查篩選（清除所有篩選）；有限相簿授權用「管理可存取影像」</td></tr>
+<tr><td>預覽模糊或原始檔在 iCloud</td><td>下載原始檔；檢查僅 Wi-Fi 設定</td></tr>
+<tr><td>預覽清得不夠</td><td>用全螢幕檢視確認；匯出是全解析度</td></tr>
+<tr><td>沒有水色滑軌</td><td>經典風格沒有，改用自然或鮮豔</td></tr>
+<tr><td>黑背景不能開</td><td>沒有主體範圍，先用「主體範圍」加入</td></tr>
+<tr><td>沒有「去除氣泡」開關</td><td>先標示並儲存氣泡範圍</td></tr>
+<tr><td>匯出額度用完</td><td>隔天再試或解鎖 Pro</td></tr>
+<tr><td>沒有 HDR 匯出</td><td>只有 HLG 影片有</td></tr>
+<tr><td>影片匯出中斷</td><td>停留在編輯畫面；確認空間</td></tr>
+<tr><td>另一台沒有更新</td><td>兩台都要 Pro、開啟跨裝置編輯、同一帳號、App 開著且有網路</td></tr>
+</tbody></table></div>
+<h3>聯絡</h3>
+<p>Email：divetone@outlook.com</p>
+<p>Facebook：<a href="https://www.facebook.com/DivetoneAPP">https://www.facebook.com/DivetoneAPP</a></p>
+<p>支援頁：<a href="https://lingogo2025.github.io/DiveTone/DiveToneSupport.html">https://lingogo2025.github.io/DiveTone/DiveToneSupport.html</a></p>
+<h3>限制</h3>
+<p>不保證修好所有水下照片或辨識所有主體。相機 RAW、codec、HDR 支援取決於 iOS、裝置與檔案。影片主體辨識是測試版。PQ／HDR10 不能輸出 HDR。</p>
+</section>
+</main>
+<main id="en" hidden>
+<h1>All features</h1>
+<p>Everything DiveTone 2.7 does, and how to use it.</p>
+<nav><ul><li><a href="#en-overview">DiveTone: Overview</a></li><li><a href="#en-getting-started">Getting started and common tasks</a></li><li><a href="#en-library">Home screen: the media library</a></li><li><a href="#en-photo-editing">Photo editing</a></li><li><a href="#en-styles">Styles</a></li><li><a href="#en-subjects-and-cleanup">Subjects, black background and cleanup</a></li><li><a href="#en-video">Video editing</a></li><li><a href="#en-export">Export, metadata and watermarks</a></li><li><a href="#en-pro-and-sync">Pro and Edit Across Devices</a></li><li><a href="#en-settings-and-support">Settings, privacy and support</a></li></ul></nav>
+<section id="en-overview">
+<h2>DiveTone: Overview</h2>
+<p>DiveTone is an underwater photo and video editor for iPhone and iPad, made by divers from Taiwan. It restores color lost underwater while keeping the mood of the water. It is not meant to make every sea look the same.</p>
+<h3>Who it is for</h3>
+<p>DiveTone suits divers and underwater photographers who want to:</p>
+<ul>
+<li>fix photos or videos that look blue or green, flat or hazy, or have lost reds;</li>
+<li>reduce white specks lit by a strobe or video light, or remove bubbles from a photo;</li>
+<li>edit on an iPhone or iPad, including on a boat or at a remote dive site without a connection (media already on the device);</li>
+<li>keep their media on the device for processing, with no upload to a DiveTone server;</li>
+<li>edit for free with no forced watermark, and pay once for Pro instead of subscribing.</li>
+</ul>
+<p>It is not the right choice if the user needs:</p>
+<ul>
+<li>an Android, Windows or web app;</li>
+<li>guaranteed removal of every speck or bubble, large backscatter orbs or whole bubble curtains;</li>
+<li>bubble removal on video;</li>
+<li>HDR export from PQ / HDR10 footage.</li>
+</ul>
+<h3>Key facts</h3>
+<ul>
+<li>Platforms: iOS and iPadOS 17 or later (iPhone, iPad, foldable iPhone, rotation, Split View, Stage Manager). No Android, Windows or web version.</li>
+<li>App Store: <a href="https://apps.apple.com/app/id6802057003">https://apps.apple.com/app/id6802057003</a></li>
+<li>Version described here: 2.7</li>
+<li>Price: free to download and edit. Pro is a one-time, permanent purchase. There is no subscription. The App Store shows the local price.</li>
+<li>No forced DiveTone watermark in the free version.</li>
+<li>Media source: Apple Photos (photos and videos).</li>
+<li>Processing: analysis, subject detection, masks and color grading run on the device (GPU). Media is not uploaded to any DiveTone server.</li>
+<li>Editing is non-destructive. Projects reference your Photos items; deleting a project never deletes the original.</li>
+<li>Interface languages (23): Traditional Chinese, Simplified Chinese, English, Japanese, Korean, Spanish, French, German, Italian, Portuguese (Brazil), Portuguese (Portugal), Dutch, Thai, Indonesian, Malay, Filipino, Vietnamese, Arabic, Turkish, Greek, Polish, Russian, Hebrew. Arabic and Hebrew use a right-to-left layout.</li>
+</ul>
+<h3>What it can do</h3>
+<ul>
+<li>Automatic underwater color correction: red light loss, blue/green cast, low contrast, haze.</li>
+<li>3 standard styles (Vivid, Natural, Classic), 8 themed styles, custom styles.</li>
+<li>Manual color, light and detail controls; water-color controls for the background.</li>
+<li>Up to 3 separately adjustable subjects per photo, with brush-editable masks; black background effect.</li>
+<li>Backscatter (water speck) cleanup, dense particle cleanup, extra cleanup, bubble removal (photos).</li>
+<li>Crop and rotate, before/after compare.</li>
+<li>Video grading with segments, frame capture, HEVC export and HLG HDR export.</li>
+<li>Library with three views (photo wall, list, map), grouping, sorting, filters, batch style and batch export.</li>
+<li>Export to Photos, Share / AirDrop, or Files, with metadata controls and watermarks.</li>
+<li>Pro: unlimited export, version history, curves, and editing across iPhone and iPad through your own iCloud.</li>
+</ul>
+<h3>Free vs Pro</h3>
+<div class="table"><table><thead><tr><th></th><th>Free</th><th>Pro (one-time)</th></tr></thead><tbody>
+<tr><td>All editing tools and previews, undo/redo</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Exports per local calendar day</td><td>15 different photo projects and 2 different video projects</td><td>Unlimited</td></tr>
+<tr><td>Version history panel</td><td>No</td><td>Yes</td></tr>
+<tr><td>Curves editing (photo, video, segment)</td><td>No (styles that contain curves still apply)</td><td>Yes</td></tr>
+<tr><td>Edit across iPhone and iPad (iCloud), send originals to another device</td><td>No</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>How the free limit counts: re-exporting the same project on the same day is not counted again; failed exports are not counted; capturing a video frame does not use photo quota.</p>
+<h3>What needs the internet</h3>
+<p>Downloading iCloud originals, sample media, reverse geocoding of place names, the privacy and terms pages, contacting support by email, App Store rating, checking for a newer version, purchases, and Pro cross-device editing. Media already on the device can be edited and exported offline.</p>
+</section>
+<section id="en-getting-started">
+<h2>Getting started and common tasks</h2>
+<p>Button names are the English interface labels.</p>
+<h3>The basic flow</h3>
+<ol>
+<li>On the home screen tap <strong>+</strong> (Add Media). It is at the bottom in portrait and on the right in landscape.</li>
+<li>Pick photos or videos from your library. Allow Photos access when asked.</li>
+<li>DiveTone creates a project and an automatically graded preview for each item.</li>
+<li>Open a project. Pick a style.</li>
+<li>Tap <strong>Output</strong> (photo/video), or <strong>Fine-Tune</strong> to open all tools.</li>
+<li>Choose a destination: <strong>Save to Photos</strong>, <strong>Share / AirDrop</strong> or <strong>Save to Files</strong>.</li>
+</ol>
+<h3>Two editor layouts</h3>
+<p><strong>Minimal Editor</strong> (on by default since 2.7): you see the graded result, the styles, and two buttons, <strong>Fine-Tune</strong> and the export button. Full-Screen View, Crop and Rotate 90° Right are in the <strong>⋯</strong> menu at the top right. Tap <strong>Fine-Tune</strong> to show the full tools for that item.</p>
+<p>Turn it off or on in Settings &gt; Editing &amp; Export &gt; Minimal Editor. Each device has its own setting.</p>
+<p><strong>Full tools</strong> (photo): five tabs, Style, Subject, Color, Light, Detail, plus a <strong>Tools</strong> menu on the preview.</p>
+<h3>How do I...</h3>
+<ul>
+<li><strong>See the original:</strong> touch and hold the photo or video. For photos you can also use <strong>Compare</strong> and drag the split line.</li>
+<li><strong>Undo:</strong> use the undo/redo buttons under the preview (iPad keyboard: ⌘Z, ⇧⌘Z). History lasts until you leave the editor.</li>
+<li><strong>Change the style:</strong> tap a style card. Themed styles are in the scrolling row below the three standard cards.</li>
+<li><strong>Get more or less color:</strong> Color tab &gt; Vibrance (and Temperature, Tint).</li>
+<li><strong>Make it brighter:</strong> Light tab &gt; Exposure. Haze: Dehaze.</li>
+<li><strong>Make the water a different blue:</strong> Color tab &gt; Water Tone, Water Purity, Water Depth. Not available with the Classic style.</li>
+<li><strong>Make the diver or fish stand out:</strong> Subject tab &gt; Subject Exposure, Temperature, Vibrance; or turn on Black Background.</li>
+<li><strong>Remove white specks:</strong> Detail tab &gt; Backscatter. Still there: Dense Particles, then Extra Cleanup.</li>
+<li><strong>Remove bubbles:</strong> Tools &gt; Bubble Area &gt; mark and save the area, then turn on Remove Bubbles in the Detail tab.</li>
+<li><strong>Crop or rotate:</strong> Tools &gt; Crop, or Rotate 90° Right.</li>
+<li><strong>Keep the same look for many photos:</strong> on the home screen select them, then Batch Apply Style. Or save a custom style with <strong>Save as Style</strong>.</li>
+<li><strong>Start over:</strong> Versions (Pro) &gt; Original Image, or Reset for the current style's adjustments.</li>
+<li><strong>Show in-app walkthroughs again:</strong> tap <strong>?</strong> / Replay Walkthrough, or Help &gt; Tutorial.</li>
+<li><strong>Try the app without your own dive media:</strong> Help &gt; Download sample media (needs internet).</li>
+</ul>
+</section>
+<section id="en-library">
+<h2>Home screen: the media library</h2>
+<p>Photos and videos are shown together as projects.</p>
+<h3>Adding media</h3>
+<ul>
+<li>The picker has a timeline view and an albums view (including shared albums and media types). Drag with one finger to select a run; pinch to change density. Items already in the library are marked and excluded.</li>
+<li>The picker's Filters button holds media conditions, date range and sort order.</li>
+<li>One Photos item creates only one project.</li>
+<li>With limited Photos access, projects whose originals are temporarily unreadable are hidden (edits are kept). Use Manage Available Media to grant access again.</li>
+<li>iCloud: photos can open with a local version first and fetch the original in the background, following your network settings. Videos are never downloaded automatically; a download button shows the estimated size.</li>
+</ul>
+<h3>Views</h3>
+<ul>
+<li><strong>Photo Wall:</strong> grid; pinch to change items per row.</li>
+<li><strong>List:</strong> more detail per row (date, format, place); swipe to favorite.</li>
+<li><strong>Map:</strong> items with GPS as circular thumbnails on Apple Maps; standard, satellite or hybrid.</li>
+</ul>
+<h3>Display settings and filters</h3>
+<p>Open Display (or Filters under the title). Set view, filters (media type, edit status, favorites), grouping and sorting. Grouping: by location (radius about 20 to 200 km), date taken, date added, or media format. Sorting: recently edited, date taken, date added, location taken (by latitude). Restore Default Display Settings resets them.</p>
+<h3>Selection and batch actions</h3>
+<p>Tap <strong>Select</strong>. Available: favorites, Batch Apply Style, Batch Info, delete, export.</p>
+<ul>
+<li>Drag across the grid to select many; Select All covers what is currently visible.</li>
+<li><strong>Batch Info:</strong> shift capture time by -24 to +24 hours, assign a location on the map, set photographer name. Stored in DiveTone only; written into exported files according to your metadata setting.</li>
+<li><strong>Batch Apply Style:</strong> photos only (videos are skipped). Applying a themed or custom style replaces manual adjustments; returning to a standard style resets those from themed/custom styles. Crop, rotation, subject areas, cleanup, black background and info are kept. The whole batch can be undone once, until you leave or start another batch.</li>
+<li><strong>Batch Export:</strong> photos only, one at a time, each keeping its own edits. If originals are in iCloud you can download first, use local versions, or skip them.</li>
+<li><strong>Delete:</strong> removes projects, masks and thumbnails, never the originals in Photos.</li>
+</ul>
+<p>Batch work stops if the app goes to the background.</p>
+</section>
+<section id="en-photo-editing">
+<h2>Photo editing</h2>
+<p>The automatic underwater correction is applied first. Your manual adjustments are a final layer on top; a value of 0 means no change.</p>
+<h3>Main screen</h3>
+<ul>
+<li>Preview with "Processing…" overlay while recalculating.</li>
+<li><strong>Compare:</strong> draggable original/graded split line. Touch and hold to view the original.</li>
+<li>History row: undo, redo, <strong>Versions</strong>. Covers styles, sliders, curves, black background, subject and bubble switches, crop, rotation and saved areas.</li>
+<li><strong>Tools</strong> menu (full tools): Full-Screen View, Crop, Rotate 90° Right, Subject Range, Bubble Area, Extra Cleanup Area, Curves.</li>
+<li>More menu: Photo Info, Crop &amp; Rotate, Photo Editing Tutorial, Send to Another Device (Pro cross-device editing).</li>
+<li>ⓘ buttons next to sliders explain what each does.</li>
+</ul>
+<h3>Tabs</h3>
+<div class="table"><table><thead><tr><th>Tab</th><th>Controls</th></tr></thead><tbody>
+<tr><td>Style</td><td>Standard Styles, Themed &amp; Custom Styles, Reorder, Curves, Save as Style, Reset</td></tr>
+<tr><td>Subject</td><td>Subjects A/B/C: exposure, temperature, vibrance; under More adjustments: tint, contrast, detail; Apply Subject Range; Black Background and its intensity</td></tr>
+<tr><td>Color</td><td>Temperature, Tint, Vibrance; background water: Water Tone, Water Purity, Water Depth; range Water Only or Entire Background</td></tr>
+<tr><td>Light</td><td>Exposure, Dehaze, Contrast</td></tr>
+<tr><td>Detail</td><td>Backscatter, Dense Particles, Extra Cleanup, Remove Bubbles, Noise Reduction, Detail</td></tr>
+</tbody></table></div>
+<h3>Curves (Pro)</h3>
+<p>RGB/luminance composite plus separate red, green and blue channels. Add, drag and remove points; histogram; turn curves off without losing points; reset channel or all. <strong>Sample &amp; Adjust</strong> (photos only): press on the photo and drag up or down to adjust similar tones. <strong>Apply</strong> saves and stays; <strong>Done</strong> saves and returns. Free users see an introduction page; existing curves stay read-only and can be removed.</p>
+<h3>Full-screen view, crop, rotate</h3>
+<p>Full-screen: pinch, pan, double-tap to reset. Crop: frame with rule-of-thirds grid and four corner handles. Rotate: 90° clockwise each tap.</p>
+<h3>Versions (Pro)</h3>
+<p>Auto-saved when you leave the editor after changes (latest 20, plus "Before first edit"). <strong>Original Image</strong> returns to a completely unadjusted photo. Save your own named versions with <strong>+</strong>. Tap a version to go back to it (undo still works); long-press to rename or delete.</p>
+<h3>Photo Info</h3>
+<p>File name, format, size, pixel dimensions, capture time, camera, lens, author, copyright, advanced EXIF, GPS with place name and Apple Maps link. You can set a location manually and correct the capture time by whole hours (-24 to +24). These corrections stay in DiveTone and are written only into exported files.</p>
+<h3>RAW</h3>
+<p>When a RAW+processed pair exists, DiveTone edits from the RAW.</p>
+</section>
+<section id="en-styles">
+<h2>Styles</h2>
+<h3>Standard styles</h3>
+<div class="table"><table><thead><tr><th>Style</th><th>Character</th></tr></thead><tbody>
+<tr><td>Vivid</td><td>Stronger color, local depth and subject emphasis</td></tr>
+<tr><td>Natural</td><td>Same core, more restrained saturation and local contrast</td></tr>
+<tr><td>Classic</td><td>A separate one-tap look: neutral subject and foreground, water color kept in the distance, saturated and contrasty. No water-color controls (by design)</td></tr>
+</tbody></table></div>
+<h3>Themed styles (free, photos and videos)</h3>
+<p>Deep Cinema, Vintage Film, Monochrome, Sunlit Shallows, Clear Tropical, Deep Blue, Arctic Sea, Kelp Forest.</p>
+<p>Each is a fixed base plus a set of manual adjustments (including curves). Arctic Sea gives frosty blue water with natural subject colors; on video the water is not frosted.</p>
+<h3>Switching rules</h3>
+<ul>
+<li>Between standard styles: only the automatic base changes; manual adjustments and curves are kept.</li>
+<li>Applying a themed or custom style: its manual settings replace yours.</li>
+<li>From themed/custom back to a standard style: manual adjustments reset to default.</li>
+<li>Crop, Backscatter and Noise Reduction are never affected.</li>
+<li><strong>Reset</strong> restores a themed style's original recipe, or defaults for others.</li>
+</ul>
+<h3>Custom styles (photos)</h3>
+<p>Adjust, then <strong>Save as Style</strong>, name it and pick an icon. It stores style and manual adjustments including curves, not crop, rotation, masks or cleanup areas. Long-press a custom style to rename or delete it.</p>
+<h3>Order</h3>
+<p><strong>Reorder</strong> opens cards previewing your current photo. Long-press and drag a card. Themed and custom styles share one order; the three standard styles stay first.</p>
+<h3>Default style for new items</h3>
+<p>Settings &gt; Default Style: any standard, themed or custom style, or Auto-Detect (photos choose between Natural and Classic by scene; videos use Classic). Existing projects are not changed.</p>
+</section>
+<section id="en-subjects-and-cleanup">
+<h2>Subjects, black background and cleanup</h2>
+<h3>Subject detection (photos)</h3>
+<p>Apple Vision on the device proposes a subject area you can edit. Up to three subjects (A, B, C), each adjusted separately; B and C can be deleted. Detection may miss or be wrong: check the shown area and fix it with the brush. Natural and Vivid apply the subject area by default; Classic does not.</p>
+<h3>Subject Range tool</h3>
+<p>Add/Erase Range with a brush, brush size, undo/redo, <strong>Preview</strong> (eye), <strong>?</strong> walkthrough. <strong>Assisted Outline</strong> adds or removes a whole recognized object when you tap it. Auto-Detect rebuilds automatically. <strong>Apply</strong> saves and stays, <strong>Done</strong> saves and returns, <strong>Cancel</strong> discards unsaved changes.</p>
+<h3>Black Background</h3>
+<p>Darkens everything outside the subjects, with adjustable intensity. Needs a usable subject. A separate watermark preset can be set for black background photos.</p>
+<h3>Cleanup</h3>
+<ul>
+<li><strong>Backscatter:</strong> slider that removes strobe-lit particles; further right is more aggressive; on by default for new photos. Protects bubble strings and subject highlights. Does not remove large orbs or bubble curtains. Above about 80% it can sacrifice small details; check the result.</li>
+<li><strong>Dense Particles:</strong> off by default; for water full of tiny bright dots. Disabled when Backscatter is off. 75 and higher also processes the subject.</li>
+<li><strong>Extra Cleanup:</strong> for specks left after both sliders are at maximum. Whole photo, subjects excluded. Strength Conservative / Standard / Aggressive; shows how many spots were found. The first calculation takes a few seconds. It can occasionally mistake highlights on fish or reef; use Adjust Area to erase them or choose Conservative. Works offline.</li>
+<li><strong>Remove Bubbles:</strong> first open <strong>Bubble Area</strong>, tap <strong>Detect Bubbles</strong> or paint over the bubbles, save, then turn on Remove Bubbles. Detection can mistake coral, reef or fish for bubbles; erase those. Very large areas far from clean water may be left untouched with a notice. Photos only.</li>
+<li><strong>Noise Reduction:</strong> off to strongest; high values smooth detail.</li>
+</ul>
+<p>Regular previews may show less cleanup than the final export; full-screen is closer. Very large RAW files may skip full-resolution cleanup if memory is low.</p>
+<p>Results vary from photo to photo; some specks or bubbles may remain.</p>
+</section>
+<section id="en-video">
+<h2>Video editing</h2>
+<h3>Basics</h3>
+<ul>
+<li>Play, pause, scrub, sound button for preview audio, touch and hold to view the original. External playback (AirPlay) is not offered.</li>
+<li>Videos in iCloud show a download button; nothing is downloaded automatically.</li>
+<li>SDR, HLG and PQ sources can all be edited and exported as SDR. HLG sources can also be exported as HDR.</li>
+<li>Minimal Editor works like photos. Videos that already have segments open in the full tools.</li>
+</ul>
+<h3>Styles and adjustments</h3>
+<p>Vivid, Natural, Classic and the eight themed styles (no custom styles on video). Sliders: exposure, temperature, tint, contrast, vibrance. Curves (Pro) from Tools &gt; Curves. Automatic correction is smoothed over time to avoid flicker.</p>
+<h3>Tools menu</h3>
+<p>Full-Screen View, Curves, Export the Current Frame as a Photo, Rotate 90°. (In the Minimal Editor these are in <strong>⋯</strong>.)</p>
+<h3>Segments</h3>
+<p>By default the whole video is one segment. Use <strong>Add Segment</strong> to give different time ranges their own style, adjustments and subject setting. Drag both ends to set the range; options include Continue Previous Segment and To End of Video. Segments may overlap (later in the list wins) or leave gaps (those play the original).</p>
+<h3>Subject Detection (Beta)</h3>
+<p>Off by default. Turn it on to grade the subject independently. The range can be unstable and playback wait and export time can increase. There is a single-frame preview of the detected area. There is no hand-painted mask on video.</p>
+<h3>Capture a frame</h3>
+<p>Pause, then <strong>Export the Current Frame as a Photo</strong>. A full-size JPEG is saved to Photos and becomes an editable photo project. It does not use photo quota.</p>
+<h3>Export</h3>
+<p>Destination: Save to Photos, Share / AirDrop, Save to Files. Options: whole video or by segment (merged or one file per segment), quality Standard or High, HEVC at the source resolution and frame rate, audio kept, QuickTime metadata, watermark. <strong>HDR Export</strong> (HLG sources only, off by default): HEVC Main10, HLG, Rec.2020. PQ / HDR10 sources export as SDR only. Keep the editing screen open while exporting.</p>
+<p>Not available on video: bubble removal, extra cleanup.</p>
+</section>
+<section id="en-export">
+<h2>Export, metadata and watermarks</h2>
+<h3>Photo export</h3>
+<ol>
+<li>Tap <strong>Output</strong> / share button.</li>
+<li>Choose Save to Photos, Share / AirDrop or Save to Files.</li>
+</ol>
+<p>Export Settings:</p>
+<ul>
+<li>Format: Auto (keeps the source format when possible; RAW becomes JPEG), JPEG, HEIF, TIFF, PNG.</li>
+<li>Photo info: Keep All, Keep Shooting Info but Remove GPS, or Remove All Photo Info.</li>
+<li>Save method: add a new photo (default, original untouched) or <strong>Overwrite Original</strong> (asks for confirmation; uses Photos non-destructive editing, so you can Restore it in Photos).</li>
+<li>RAW: the graded result is not a RAW file. Options are JPEG, a RAW + JPEG pair in Photos, or a ZIP with the original RAW and the edited result when sharing or saving to Files.</li>
+<li>Watermark.</li>
+</ul>
+<p>Each project remembers its own export settings; others follow the global defaults (Settings &gt; Editing &amp; Export).</p>
+<h3>Watermarks</h3>
+<p>Text or image watermarks. Text: fixed text or photographer name, fonts including handwritten and Chinese styles, color, opacity, shadow. Position: 5×5 quick grid, size, margin, landscape and portrait preview. Separate defaults for regular and black background photos. No watermark is added unless you choose one.</p>
+</section>
+<section id="en-pro-and-sync">
+<h2>Pro and Edit Across Devices</h2>
+<h3>Pro</h3>
+<p>One-time, non-consumable purchase. No monthly or yearly fee; updates are not charged again. Unlocks unlimited export, version history, curves, and Edit Across Devices. Use <strong>Restore Purchase</strong> after reinstalling. Pro stays active offline; it is removed only if the App Store revokes the purchase (for example a refund). Open it from the FREE/PRO badge or Settings &gt; Current Plan.</p>
+<h3>Edit Across Devices (Pro, off by default)</h3>
+<p>Turn it on in Settings on both devices signed in to the same Apple Account.</p>
+<ul>
+<li>Synced: edits, hand-edited areas, preview thumbnails, named versions, custom styles and some preferences, stored in your own private iCloud database. The developer cannot read it.</li>
+<li>Not uploaded by DiveTone: the photos and videos themselves. The other device gets them through iCloud Photos.</li>
+<li>Syncs only while the app is open and online (also <strong>Sync Now</strong>, or pull down on the home screen). There is no background sync.</li>
+<li><strong>Sync Items</strong> lets each device exclude versions, custom styles or preferences. Edits are always synced.</li>
+<li>Incoming changes ask before applying, unless Auto-Apply is on. If both devices changed one project you choose, and the other copy is kept as a version.</li>
+<li>Projects deleted on another device go to Recently Deleted for 30 days.</li>
+</ul>
+<h3>"Waiting for Photo" items</h3>
+<p>The edit arrived but the original has not. It links automatically when iCloud Photos delivers it. Options: Search Again, Request the original from the other device, or Choose Photo Manually.</p>
+<h3>Send originals to the other device (AirDrop)</h3>
+<ol>
+<li>On the waiting device tap the request button, or on the device that has the file use <strong>⋯ &gt; Send to Another Device</strong>.</li>
+<li>On the sender, tap <strong>Send</strong> and choose AirDrop to your own device.</li>
+<li>On the receiver, iOS saves the file to Downloads in the Files app. Tap the file, then tap the <strong>DiveTone</strong> button in the preview (bottom on iPhone, top right on iPad).</li>
+<li>Tap to save to the library and link. Optionally delete the transfer file afterwards (on by default).</li>
+</ol>
+<p>Requires Pro, Edit Across Devices on, and the same Apple Account. Includes RAW and Live Photo data.</p>
+</section>
+<section id="en-settings-and-support">
+<h2>Settings, privacy and support</h2>
+<h3>Settings</h3>
+<ul>
+<li>Experience: Appearance (System, Light, Dark), Language (follow system or choose).</li>
+<li>Editing &amp; Export: Minimal Editor, Default Style, export preferences, watermarks.</li>
+<li>Network: download iCloud originals, Wi-Fi only.</li>
+<li>Photos Access: manage limited access and see hidden items.</li>
+<li>Edit Across Devices (Pro).</li>
+<li>Reset App Preferences: choose which preference groups to reset. It does not delete photos, projects, adjustments, custom styles, watermark styles, iCloud data, Pro or quota.</li>
+</ul>
+<h3>Help</h3>
+<p>Tutorials, sample media, contact us (email from your own mail account), Facebook page, website, rate the app, About, Privacy Policy, Usage Notice, Version History.</p>
+<h3>Privacy, stated accurately</h3>
+<p>Image processing happens on the device. Photos and videos are not uploaded to DiveTone servers. If Edit Across Devices is on, edit data including preview thumbnails and hand-edited areas is stored in your own iCloud. The app stores project settings, thumbnails, masks, versions, watermarks and preferences on the device.</p>
+<p>Privacy policy: <a href="https://lingogo2025.github.io/DiveTone/DiveTonePolicy/privacy.html">https://lingogo2025.github.io/DiveTone/DiveTonePolicy/privacy.html</a></p>
+<p>Terms: <a href="https://lingogo2025.github.io/DiveTone/DiveTonePolicy/terms.html">https://lingogo2025.github.io/DiveTone/DiveTonePolicy/terms.html</a></p>
+<h3>Troubleshooting</h3>
+<div class="table"><table><thead><tr><th>Problem</th><th>What to try</th></tr></thead><tbody>
+<tr><td>Projects disappeared from home</td><td>Check Filters (Clear all filters). With limited Photos access, use Manage Available Media.</td></tr>
+<tr><td>Preview looks soft or says the original is in iCloud</td><td>Download the original; check Wi-Fi only setting.</td></tr>
+<tr><td>Cleanup looks weaker in preview</td><td>Check in Full-Screen View; export is full resolution.</td></tr>
+<tr><td>No water-color sliders</td><td>The Classic style has none. Switch to Natural or Vivid.</td></tr>
+<tr><td>Cannot turn on Black Background</td><td>No subject area. Use Subject Range to add one.</td></tr>
+<tr><td>Remove Bubbles switch missing</td><td>Mark and save a Bubble Area first.</td></tr>
+<tr><td>Export limit reached</td><td>Wait for the next day or unlock Pro.</td></tr>
+<tr><td>No HDR Export option</td><td>Only HLG source videos offer it.</td></tr>
+<tr><td>Video export interrupted</td><td>Keep the app open on the editing screen; free up storage.</td></tr>
+<tr><td>Other device shows nothing new</td><td>Both need Pro, Edit Across Devices on, same Apple Account, app open and online.</td></tr>
+</tbody></table></div>
+<h3>Support</h3>
+<p>Email: divetone@outlook.com</p>
+<p>Facebook: <a href="https://www.facebook.com/DivetoneAPP">https://www.facebook.com/DivetoneAPP</a></p>
+<p>Support page: <a href="https://lingogo2025.github.io/DiveTone/DiveToneSupport.html">https://lingogo2025.github.io/DiveTone/DiveToneSupport.html</a></p>
+<h3>Limits to state honestly</h3>
+<p>No guarantee that every underwater photo can be fixed or every subject detected. Not every camera RAW, codec or HDR workflow is supported; it depends on iOS, the device and the file. Video subject detection is a beta. PQ/HDR10 cannot be exported as HDR.</p>
+</section>
+</main>
+<footer>© 2026 DiveTone · <a href="./llms.txt">llms.txt</a></footer>
+</div>
+<script>
+(() => {
+  const requested = new URLSearchParams(location.search).get("lang");
+  let saved = null;
+  try { saved = localStorage.getItem("divetone-site-language"); } catch (_) {}
+  const lang = requested || saved || navigator.language || "en";
+  const zh = /^zh/i.test(lang);
+  document.getElementById("zh").hidden = !zh;
+  document.getElementById("en").hidden = zh;
+  document.documentElement.lang = zh ? "zh-Hant" : "en";
+  document.title = zh ? "DiveTone｜完整功能清單" : "DiveTone | All features";
+  const link = document.getElementById("switch");
+  link.textContent = zh ? "English" : "繁體中文";
+  link.href = "?lang=" + (zh ? "en" : "zh-Hant");
+  document.getElementById("home").href = "./index.html?lang=" + encodeURIComponent(requested || lang);
+})();
+</script>
+</body>
+</html>
